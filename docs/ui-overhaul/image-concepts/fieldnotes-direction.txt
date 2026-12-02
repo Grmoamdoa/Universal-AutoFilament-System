@@ -1,0 +1,21 @@
+Direction: FIELDNOTES — a material library that leads naturally into project preparation.
+
+Create a richly resolved yet practical UI concept board. Give it a warm, tactile editorial character: warm ivory workspace, ink-colored text, quiet terracotta accents, clean humanist sans for data and controls, distinctive but restrained serif for the material-library title and selected-spool heading. Plenty of considered space, fine separators and a strong grid; fewer floating boxes. Spool-color discs and subtle material illustrations can identify records, but do not turn this into a physical-spool product advertisement.
+
+Composition: one large desktop web-app view dominates about two-thirds of the board. Two full iPhone screen designs beside it show the scanned material and a destination review. Include a small label preview near the desktop record detail, integrated into the board without covering important content. Title outside the screens: "Fieldnotes" and a small subtitle "A material-first workspace". Do not duplicate this title as a giant hero inside the app. Board title and screen frames should be quiet; the actual UI should dominate.
+
+Desktop screen:
+Use a horizontal product navigation with "Materials", "Handoffs", "Labels", "Connection". Product name "AutoFilament". A compact local-Mac status, not an account/avatar. Main heading "Material library" with useful "Add spool" and "Archived" actions. A realistic search and material/mapping filter line is an optional design proposal; if shown, make it subordinate to the collection. A well-aligned material list shows three sample records, names, small color representations, material family, brand or diameter, nominal weight, and mapping status. The blue Voxel PLA-CF is visibly selected. Keep human-readable names readable rather than making the table too dense.
+A selected-record inspector/dossier gives "Voxel PLA-CF", Blue, 1.75 mm, 1000 g nominal, "Software test", exact Generic PLA-CF starting preset, and "Uncalibrated". Provide "Edit spool", reversible "Archive", and "View label" affordances. Reference/provenance treatment is credible and modest.
+An attached project context or compact review area shows native-baseline.3mf, X2D 0.4 mm and OrcaSlicer, Material 1 receiving blue PLA-CF, Material 2 staying orange PLA Basic. Its main action is "Prepare updated copy". The collection remains the main organizing structure; project context should not overwhelm it.
+In a short recent-handoff area, show the wider-history scope explicitly and sensible status chips. An old confirmed copy can coexist with the currently ready-to-prepare state only if it is clearly a separate historical row with a different filename. Do not imply the current copy is already generated.
+
+Phone screen 1 — arrived from a scan:
+The blue spool record is instantly recognizable: "Voxel PLA-CF", Blue, software-test badge, core facts, compatible preset and uncalibrated note. Offer a clear "Use in project" action with secondary Edit / Label access. Compact phone navigation; no giant desktop table squeezed into a phone.
+
+Phone screen 2 — project review:
+Title "Review project copy". Source filename, destination, Material 1 change and Material 2 unchanged are legible. Main action "Prepare updated copy"; include a small "Original stays unchanged" note. This is a review state, not a launch success. Show enough shared record identity that the two phone screens read as one continuous journey.
+
+Label preview: human-readable "Voxel PLA-CF · Blue", a small illustrative QR layout, stable record identifier, "Software test", and "Label preview". Keep it visibly secondary. The board should show how the same identity bridges digital collection, phone scan and physical label.
+
+Aim for a mature, cohesive, implementable workshop app with careful typography and useful details. This concept should feel fundamentally different from a technical control-room dashboard or a stepper wizard.

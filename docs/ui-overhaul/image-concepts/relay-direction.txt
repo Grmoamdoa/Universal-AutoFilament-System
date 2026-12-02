@@ -1,0 +1,21 @@
+Direction: RELAY — the phone leads a clear scan-to-project journey, with the Mac supporting setup and review.
+
+Create a high-fidelity product UI concept board with a confident, approachable mobile utility character. Light clean surfaces, deep ink text, restrained indigo/blue primary actions, soft cool neutrals and a small warm accent where useful. Strong readable typography and generous but efficient touch spacing. A distinctive identity can emerge from the material-color ring and clear stage language. No large decorative hero, giant slogan or startup marketing page. The design should feel fast and usable while standing in a workshop.
+
+Composition: three complete, evenly sized iPhone screens are the primary story, connected by very subtle directional cues; a complete compact Mac companion workspace is also shown as a supporting desktop view. Arrange the board so each phone's real UI text remains large enough to read. A landscape layout may place the three phones in one group and the desktop screen in an adjacent or lower group; let clarity determine placement. Title outside the app "Relay" with subtitle "Scan. Review. Check." Keep all screen edges visible, no oblique hardware, no photograph or hands.
+
+Phone 1 — scanned record:
+Compact AutoFilament chrome and "Mac paired" status. A blue spool-color ring, "Voxel PLA-CF", "Blue", "Software test", material PLA-CF, 1.75 mm and 1000 g nominal. Exact Generic PLA-CF mapped preset in a neat text block and quiet uncalibrated note. Primary "Review project"; secondary "Edit spool" and "View label". Show only enough navigation for spools, handoffs and connection; the scanned record has priority. Optional tiny step text "Spool / Review / Check" supports orientation without clutter.
+
+Phone 2 — destination review:
+Title "Review project copy". Clearly identify "native-baseline.3mf", "X2D · 0.4 mm", "OrcaSlicer 2.4.2". Show the blue PLA-CF material going into Material 1 and the orange PLA Basic remaining in Material 2. Present preserved Textured PEI / 0.21 mm context compactly. Main action "Prepare updated copy". A short note says "A new copy. Your original stays unchanged." Include Back. This is PREPARATION REVIEW, not already-open or confirmed.
+
+Phone 3 — after prepare and open request:
+Title "Check Orca on your Mac" and distinct status "Open requested". Filename "native-baseline-PLA-CF-01.3mf". Checklist cues "Filename matches" and "Material 1 is blue PLA-CF" with primary "I checked it in Orca"; secondary "Open project again". A compact "Copy prepared" step precedes this stage in a progress path, and "User confirmed" is shown only as the next pending stage, not the current state. No auto-verified success check mark, printer connection or physical-loading statement.
+
+Mac companion workspace:
+A clear local-workspace title, current destination X2D 0.4 mm / OrcaSlicer 2.4.2 and registered project native-baseline.3mf with a Mac-only "Choose .3mf" action. A modest phone connection module explains eight-character pairing without exposing a real code: show a single placeholder "8-character code" or separated empty cells and "Pair phone". If the workspace says phone already paired, make the pairing module a separately labeled alternate state rather than a contradictory current state. Recent handoffs show filename, spool and the distinct prepared/open-request/user-confirmed labels attached to different historical jobs. Include access to Spools and Labels without making every setup tool dominate the view.
+
+Supporting recovery detail, only if there is clean space: a compact alternate-state strip "Can't reach this Mac" with "Try again", or an unmapped material notice "Choose a compatible preset" with "Edit spool". This is grounded in real app states, not a notification center.
+
+The design should tell one accurate continuous workflow and make the destination unmistakable. It should differ structurally from Workbench's parallel panels and Fieldnotes' library-first view. Keep UI practical, polished, readable and free of invented telemetry or print controls.

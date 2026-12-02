@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-02",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "Three independent new mobile-only generations without image references; one targeted Nightfall text edit using v1 as reference. No CLI fallback.",
+  "transparent_background": false,
+  "feedback": "Mobile focus; modern and high-end; fewer generic cards.",
+  "selected": [
+    {
+      "direction": "index",
+      "file": "index-board-v1.png",
+      "width": 1475,
+      "height": 1067,
+      "bytes": 1391262,
+      "sha256": "34bc3c5d71c8609f7fe37ec2b87053d2a5b2ee968702c80144b97db5f3e5debc",
+      "generation_prompt": "index-request.txt",
+      "refinement_prompt": null
+    },
+    {
+      "direction": "nightfall",
+      "file": "nightfall-board-v2.png",
+      "width": 1476,
+      "height": 1065,
+      "bytes": 1685255,
+      "sha256": "5833cd9182fa5dc78af955f3cf3b718de76bd5f004d7630100a817f991a7588c",
+      "generation_prompt": "nightfall-request.txt",
+      "refinement_prompt": "nightfall-refinement.txt"
+    },
+    {
+      "direction": "offset",
+      "file": "offset-board-v1.png",
+      "width": 1477,
+      "height": 1065,
+      "bytes": 1606739,
+      "sha256": "e5090d77e743fdde83ddd46e6b166fe27520dae23594254d2199a1444262b979",
+      "generation_prompt": "offset-request.txt",
+      "refinement_prompt": null
+    }
+  ],
+  "retained_first_pass": "nightfall-board-v1.png",
+  "review": [
+    "All selected boards visually reviewed for mobile composition and current saved-project workflow.",
+    "Three successive pages: scanned identity/project review, copy prepared, opening requested/manual check pending.",
+    "Nightfall v2 corrects an unsupported opened-in-Orca claim to requested wording.",
+    "Static proposals only. Runtime, accessibility, error-state coverage and secondary routes still need implementation and testing. No production code or live data changed."
+  ]
+}

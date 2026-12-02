@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-02",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "Reference-guided Tangent and Cut refinements plus two-reference hybrid synthesis; targeted Tangent result-page flattening. No CLI fallback or image editing in code.",
+  "transparent_background": false,
+  "selected": [
+    {
+      "direction": "tangent",
+      "file": "tangent-refined-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1783068,
+      "sha256": "5b59d4d26b08a35da8dcba5f1f3fdf4792ea1a61c73be947864ed179f121abfd",
+      "prompt": "tangent-request.txt",
+      "references_in_order": [
+        {
+          "file": "../mobile-round-4/tangent-board-v1.png",
+          "sha256": "5dbae86f47358f95e568cda8c59df3d033997e71329b5eaa9afc4d3272375ed1"
+        }
+      ],
+      "additional_refinement": {
+        "prompt": "tangent-result-refinement.txt",
+        "reference": "tangent-refined-v1.png"
+      }
+    },
+    {
+      "direction": "cut",
+      "file": "cut-refined-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1560703,
+      "sha256": "86cc8ac31375824b9f92e9303d3fa5eb6adde71fbe00f0d5791b74c1f55a315d",
+      "prompt": "cut-request.txt",
+      "references_in_order": [
+        {
+          "file": "../mobile-round-4/cut-board-v1.png",
+          "sha256": "08a6fed015ed79167e201ae1f6e05b0aa0d64e567b59adf68d265c39414b123e"
+        }
+      ],
+      "additional_refinement": null
+    },
+    {
+      "direction": "hybrid",
+      "file": "hybrid-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1760669,
+      "sha256": "a8951ededc2075b73fad8a81a12a6546f15c19f8df2f94fbdea6b125436301c2",
+      "prompt": "hybrid-request.txt",
+      "references_in_order": [
+        {
+          "file": "../mobile-round-4/tangent-board-v1.png",
+          "sha256": "5dbae86f47358f95e568cda8c59df3d033997e71329b5eaa9afc4d3272375ed1"
+        },
+        {
+          "file": "../mobile-round-4/cut-board-v1.png",
+          "sha256": "08a6fed015ed79167e201ae1f6e05b0aa0d64e567b59adf68d265c39414b123e"
+        }
+      ],
+      "additional_refinement": null
+    }
+  ],
+  "retained_first_pass": "tangent-refined-v1.png",
+  "review": [
+    "Selected boards visually inspected against current saved-project workflow.",
+    "Tangent shows material, review/Prepare copy and prepared result/Open in Orca. No premature launch or verification.",
+    "Cut shows material/preparation, copy prepared, and later open-request state with manual check pending. Secondary record swatches corrected.",
+    "Hybrid shows material/Review copy, copy prepared, then open requested/manual check pending. Intermediate review/Prepare screen is not depicted.",
+    "All are static visual proposals. Typeface choice, responsive layout, contrast/accessibility and secondary/error routes require specification and implementation testing. No app code, live data, projects or printer state changed."
+  ]
+}

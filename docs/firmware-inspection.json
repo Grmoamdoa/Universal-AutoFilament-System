@@ -1,0 +1,364 @@
+{
+  "inspection_date": "2026-10-20",
+  "source_directory": "offline-ota-x2d_v01",
+  "method": "Read-only inventory, embedded JSON parsing, ZIP JSON parsing, SHA-256 comparison against the supplied package manifest. No executables run, firmware decrypted, files flashed, or firmware modified.",
+  "model_name_in_manifest": "N6",
+  "printer_model_identification": "Bambu Lab X2D: source folder name and official Bambu Studio machine model N6 agree.",
+  "ota_version": "01.02.00.00",
+  "model_manifest_version": "01.02.00.00",
+  "package_file_count": 21,
+  "all_package_hashes_match": true,
+  "signature_verification_performed": false,
+  "hash_verification_limitation": "Matching the supplied manifest establishes internal consistency, not vendor authenticity or cryptographic signature validity.",
+  "json_payload_offsets_bytes": {
+    "ota_package-list.json.sig": 528,
+    "ota-n6_v01.02.00.00-20260730065825.json.sig": 528
+  },
+  "filament_tables": [
+    {
+      "file": "filament-0.2.json",
+      "profile_count": 31,
+      "generic_profile_count": 9,
+      "generic_profile_names": [
+        "Generic PLA",
+        "Generic PETG",
+        "Generic ABS",
+        "Generic ASA",
+        "Generic HIPS",
+        "Generic PC",
+        "Generic PETG HF",
+        "Generic PLA High Speed",
+        "Generic PVA"
+      ],
+      "fields": [
+        "chamber_temperatures",
+        "filament_contact_safe",
+        "filament_density",
+        "filament_dev_ams_drying_ams_limitations",
+        "filament_dev_ams_drying_heat_distortion_temperature",
+        "filament_dev_ams_drying_temperature",
+        "filament_dev_ams_drying_time",
+        "filament_dev_chamber_drying_bed_temperature",
+        "filament_dev_chamber_drying_time",
+        "filament_dev_drying_cooling_temperature",
+        "filament_dev_drying_softening_temperature",
+        "filament_emission_safe",
+        "filament_id",
+        "filament_ingredients_safe",
+        "filament_is_support",
+        "filament_vendor",
+        "nozzle_temperature",
+        "required_nozzle_HRC",
+        "setting_id",
+        "temperature_vitrification",
+        "type"
+      ]
+    },
+    {
+      "file": "filament-0.4.json",
+      "profile_count": 74,
+      "generic_profile_count": 27,
+      "generic_profile_names": [
+        "Generic PLA",
+        "Generic PETG",
+        "Generic ABS",
+        "Generic TPU",
+        "Generic ASA",
+        "Generic BVOH",
+        "Generic EVA",
+        "Generic HIPS",
+        "Generic PA",
+        "Generic PA-CF",
+        "Generic PC",
+        "Generic PCTG",
+        "Generic PE",
+        "Generic PE-CF",
+        "Generic PETG HF",
+        "Generic PETG-CF",
+        "Generic PHA",
+        "Generic PLA High Speed",
+        "Generic PLA Silk",
+        "Generic PLA-CF",
+        "Generic PP",
+        "Generic PP-CF",
+        "Generic PP-GF",
+        "Generic PPA-CF",
+        "Generic PPA-GF",
+        "Generic PVA",
+        "Generic TPU for AMS"
+      ],
+      "fields": [
+        "chamber_temperatures",
+        "filament_contact_safe",
+        "filament_density",
+        "filament_dev_ams_drying_ams_limitations",
+        "filament_dev_ams_drying_heat_distortion_temperature",
+        "filament_dev_ams_drying_temperature",
+        "filament_dev_ams_drying_time",
+        "filament_dev_chamber_drying_bed_temperature",
+        "filament_dev_chamber_drying_time",
+        "filament_dev_drying_cooling_temperature",
+        "filament_dev_drying_softening_temperature",
+        "filament_emission_safe",
+        "filament_id",
+        "filament_ingredients_safe",
+        "filament_is_support",
+        "filament_vendor",
+        "nozzle_temperature",
+        "required_nozzle_HRC",
+        "setting_id",
+        "temperature_vitrification",
+        "type"
+      ]
+    },
+    {
+      "file": "filament-0.6.json",
+      "profile_count": 75,
+      "generic_profile_count": 27,
+      "generic_profile_names": [
+        "Generic PLA",
+        "Generic PETG",
+        "Generic ABS",
+        "Generic TPU",
+        "Generic ASA",
+        "Generic BVOH",
+        "Generic EVA",
+        "Generic HIPS",
+        "Generic PA",
+        "Generic PA-CF",
+        "Generic PC",
+        "Generic PCTG",
+        "Generic PE",
+        "Generic PE-CF",
+        "Generic PETG HF",
+        "Generic PETG-CF",
+        "Generic PHA",
+        "Generic PLA High Speed",
+        "Generic PLA Silk",
+        "Generic PLA-CF",
+        "Generic PP",
+        "Generic PP-CF",
+        "Generic PP-GF",
+        "Generic PPA-CF",
+        "Generic PPA-GF",
+        "Generic PVA",
+        "Generic TPU for AMS"
+      ],
+      "fields": [
+        "chamber_temperatures",
+        "filament_contact_safe",
+        "filament_density",
+        "filament_dev_ams_drying_ams_limitations",
+        "filament_dev_ams_drying_heat_distortion_temperature",
+        "filament_dev_ams_drying_temperature",
+        "filament_dev_ams_drying_time",
+        "filament_dev_chamber_drying_bed_temperature",
+        "filament_dev_chamber_drying_time",
+        "filament_dev_drying_cooling_temperature",
+        "filament_dev_drying_softening_temperature",
+        "filament_emission_safe",
+        "filament_id",
+        "filament_ingredients_safe",
+        "filament_is_support",
+        "filament_vendor",
+        "nozzle_temperature",
+        "required_nozzle_HRC",
+        "setting_id",
+        "temperature_vitrification",
+        "type"
+      ]
+    },
+    {
+      "file": "filament-0.8.json",
+      "profile_count": 75,
+      "generic_profile_count": 27,
+      "generic_profile_names": [
+        "Generic PLA",
+        "Generic PETG",
+        "Generic ABS",
+        "Generic TPU",
+        "Generic ASA",
+        "Generic BVOH",
+        "Generic EVA",
+        "Generic HIPS",
+        "Generic PA",
+        "Generic PA-CF",
+        "Generic PC",
+        "Generic PCTG",
+        "Generic PE",
+        "Generic PE-CF",
+        "Generic PETG HF",
+        "Generic PETG-CF",
+        "Generic PHA",
+        "Generic PLA High Speed",
+        "Generic PLA Silk",
+        "Generic PLA-CF",
+        "Generic PP",
+        "Generic PP-CF",
+        "Generic PP-GF",
+        "Generic PPA-CF",
+        "Generic PPA-GF",
+        "Generic PVA",
+        "Generic TPU for AMS"
+      ],
+      "fields": [
+        "chamber_temperatures",
+        "filament_contact_safe",
+        "filament_density",
+        "filament_dev_ams_drying_ams_limitations",
+        "filament_dev_ams_drying_heat_distortion_temperature",
+        "filament_dev_ams_drying_temperature",
+        "filament_dev_ams_drying_time",
+        "filament_dev_chamber_drying_bed_temperature",
+        "filament_dev_chamber_drying_time",
+        "filament_dev_drying_cooling_temperature",
+        "filament_dev_drying_softening_temperature",
+        "filament_emission_safe",
+        "filament_id",
+        "filament_ingredients_safe",
+        "filament_is_support",
+        "filament_vendor",
+        "nozzle_temperature",
+        "required_nozzle_HRC",
+        "setting_id",
+        "temperature_vitrification",
+        "type"
+      ]
+    }
+  ],
+  "package_files": [
+    {
+      "file": "xm-ota_v00.00.54.32.zip",
+      "size_bytes": 399682248,
+      "sha256": "3d4c9881c0097c638864277664954e774f7ed441e66db7049e310363761dc874",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "fs-ota_v00.00.16.65-20260616093703.json.sig",
+      "size_bytes": 785,
+      "sha256": "d47fb987d2d21d0b0e1b49890e174e5ffd22e196b94b0877903510da61187136",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "eef_rev1-firmware-v00.00.13.35-20251113172641_product.bin.sig",
+      "size_bytes": 25056,
+      "sha256": "069682eef1837d0bc9ac66713558a4bf4f3a892d68dc25cea593adeba969b3fb",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "mc_rev12-firmware-v03.00.91.36-20260708175323_product.bin.sig",
+      "size_bytes": 913936,
+      "sha256": "4431f1b2833894950ad0cb17406fe2bb671e9aedb1b34d1eb2a0d172bd0560d9",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ams_rev8-firmware-v01.00.06.87-20260109152259_product.bin.sig",
+      "size_bytes": 96200,
+      "sha256": "5a54adb6b688d444f89331cb85ea4f41b61bfd30c4aaebe097e5a83a37f3f45d",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ota_filament-v02.07.00.09-20260714102915.zip.sig",
+      "size_bytes": 11133,
+      "sha256": "9e03038b17f33a86746284587cdd627e4fb7a9642ba4b104c18bcabfcf1bb57a",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "smc_rev3-firmware-v02.00.18.23-20260316172805_product.bin.sig",
+      "size_bytes": 321608,
+      "sha256": "ec6b269410ebda2b0f49c7238c32e8551f0cc4afe15167e202f9358f85e74bbb",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "n3s_rev5-firmware-v05.00.22.19-20260616201708_product.bin.sig",
+      "size_bytes": 160552,
+      "sha256": "ce0fd6154fd789eecb36945f8886a5c86602cf65ce851f9de0bb013264d987b0",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "update-v00.00.54.32-20260723113209_product.img.sig",
+      "size_bytes": 559371354,
+      "sha256": "279551f3cfa8ce9dfb5484d04f2c630c1a3ccf6667fecbf969559d2b04aa96ba",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "n3f_rev5-firmware-v05.00.22.19-20260616201033_product.bin.sig",
+      "size_bytes": 171968,
+      "sha256": "6b10d821da6519c91847beee0c98a9f9857b5546d35fb2c9a0ce907ec518a12c",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "th_rev6-firmware-v03.00.27.22-20260622094024_product.bin.sig",
+      "size_bytes": 319728,
+      "sha256": "e9147fb6d17df309e1f53ede163dd0e5c7a7371dc5cd4f1c8e51de578c252ef3",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ota-ahb_v02.00.17.18-20260313094441.json.sig",
+      "size_bytes": 797,
+      "sha256": "6a43e43cc70e53f3398f31fc4d5191d21badada3ef0f6ac9a9bf9a1f1e869ed3",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "n3s-ota_v05.00.22.19-20260617012425.json.sig",
+      "size_bytes": 792,
+      "sha256": "7c3d749b42dfb57d13625bcf94d4eac7d5561e95fb4fb54a2bbb91845400fa16",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "eef-ota_v00.00.13.35-20251118161145.json.sig",
+      "size_bytes": 791,
+      "sha256": "3882be6ad5946a3d0c9d67cce463f02a642082b3a28001e6dc9133bd77046474",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "fs_rev1-firmware-v00.00.16.65-20260615172136_product.bin.sig",
+      "size_bytes": 25136,
+      "sha256": "a7a6659ca8b8777a272d99da2a0c4dad250902d6c810c31e1bd3eaad20a26224",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "xm-ota_v00.00.54.32-20260723113209.json.sig",
+      "size_bytes": 3526,
+      "sha256": "60353ad299cbded72145dc215a871b237bb8a86a8430b23aab7c64d6655a861f",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ams-ota_v01.00.06.87-20260109153848.json.sig",
+      "size_bytes": 991,
+      "sha256": "0a22aa4a0cdd6c55f30e8d2a8e416b75693089acf06d4d8dcde4ca4e33b69df1",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ota-n6_v01.02.00.00-20260730065825.json.sig",
+      "size_bytes": 3419,
+      "sha256": "b7d18d42cc7e49696ab90e86d89633ddb21828bec621785115a134453a21945c",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "n3f-ota_v05.00.22.19-20260617011707.json.sig",
+      "size_bytes": 792,
+      "sha256": "edfe9d8d0d1d58bef109e1a6fcdd6bc975add021ad239476721c3e1356d6ad0c",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ams_rev7-firmware-v01.00.06.87-20260109151724_product.bin.sig",
+      "size_bytes": 94748,
+      "sha256": "6c0e5088ba0a5436b18cf484185dbe07226baf5bd5e8cae927a1d2a32111965b",
+      "matches_package_manifest": true
+    },
+    {
+      "file": "ahb-n6_rev2-firmware-v02.00.17.18-20260312194616_product.bin.sig",
+      "size_bytes": 23656,
+      "sha256": "487407f2e418645ad5707f0f3ed5db2bab1a9dcefb3b038aaad4d24824e86a82",
+      "matches_package_manifest": true
+    }
+  ],
+  "not_established": [
+    "Installed firmware version on any physical printer",
+    "Acceptance of third-party filament-setting commands on X2D",
+    "Ability to install modified firmware",
+    "Automatic slicer preset selection from spool metadata",
+    "Cryptographic authenticity of this update package"
+  ]
+}

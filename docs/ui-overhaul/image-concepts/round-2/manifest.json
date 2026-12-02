@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-02",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "three independent new generations without references; one targeted Switchboard edit using v1 as reference",
+  "transparent_background": false,
+  "selected": [
+    {
+      "direction": "switchboard",
+      "file": "switchboard-board-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1779004,
+      "sha256": "2959dff540d97946c79978073ad398fb2ae79783a5eaa4eaa651067f1a8fca2d",
+      "generation_prompt": "switchboard-request.txt",
+      "refinement_prompt": "switchboard-refinement.txt",
+      "review": "Desktop ready recipe, phone QR identity and later open-request check, full editor, Mac pairing code and label. Historical status corrected to User confirmed in v2."
+    },
+    {
+      "direction": "passport",
+      "file": "passport-board-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1492991,
+      "sha256": "c089a1d0a7e3806f2bd79f7b53e52c933d96d8aa4cd07ab927e33f40a00e0ab7",
+      "generation_prompt": "passport-request.txt",
+      "refinement_prompt": null,
+      "review": "Spool identity, desktop prepared receipt, phone record and later open-request/manual-check receipt, archive/labels/setup/editor. No material workflow contradiction found."
+    },
+    {
+      "direction": "mosaic",
+      "file": "mosaic-board-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1622305,
+      "sha256": "56cb37579607855d227e8df9c2e4a54c2447997e85192c65bd0f313a4c3c01b1",
+      "generation_prompt": "mosaic-request.txt",
+      "refinement_prompt": null,
+      "review": "Desktop task trays, phone review composer and prepared result with separately labelled after-request state, editor, unavailable-Mac recovery, labels and pairing roles. No material workflow contradiction found."
+    }
+  ],
+  "retained_first_pass": "switchboard-board-v1.png",
+  "scope": "Static concept images. Visual workflow review only; sample dates, URLs and QR artwork illustrative. No app implementation or live data changed. Existing functional inventory remains authoritative."
+}

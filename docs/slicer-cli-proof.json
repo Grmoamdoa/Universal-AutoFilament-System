@@ -1,0 +1,107 @@
+{
+  "run_date": "2026-10-20",
+  "app_version": "2.4.2",
+  "scope": "headless CLI prepared-project feasibility only",
+  "result": "passed",
+  "live_gui_selection_tested": false,
+  "fixture": "Self-authored 20 mm cube; X2D 0.4 mm; Textured PEI Plate; 17% infill and 3 walls as nondefault preservation sentinels. No physical hardware configuration verified.",
+  "checks": {
+    "same_geometry_counts": true,
+    "same_mesh": true,
+    "same_world_geometry": true,
+    "same_project_settings": true,
+    "nondefault_process_preserved": true,
+    "distinct_material_evidence": true,
+    "expected_materials": true,
+    "both_sliced": true
+  },
+  "variants": [
+    {
+      "label": "pla",
+      "exit_code": 0,
+      "vertex_count": 8,
+      "triangle_count": 12,
+      "material": {
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220",
+          "220"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X2D 0.4 nozzle"
+        ],
+        "filament_vendor": [
+          "Bambu Lab"
+        ]
+      },
+      "project": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL X2D",
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.2",
+        "sparse_infill_density": "17%",
+        "wall_loops": "3"
+      },
+      "gcode_bytes": 391661
+    },
+    {
+      "label": "petg",
+      "exit_code": 0,
+      "vertex_count": 8,
+      "triangle_count": 12,
+      "material": {
+        "nozzle_temperature": [
+          "245",
+          "245",
+          "245",
+          "245"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "230",
+          "230",
+          "230",
+          "230"
+        ],
+        "filament_type": [
+          "PETG"
+        ],
+        "filament_settings_id": [
+          "Bambu PETG HF @BBL X2D 0.4 nozzle"
+        ],
+        "filament_vendor": [
+          "Bambu Lab"
+        ]
+      },
+      "project": {
+        "printer_model": "Bambu Lab X2D",
+        "printer_settings_id": "Bambu Lab X2D 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL X2D",
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.2",
+        "sparse_infill_density": "17%",
+        "wall_loops": "3"
+      },
+      "gcode_bytes": 391681
+    }
+  ],
+  "placement_note": "Orca redistributes translation between component and build-item transforms on re-export. Mesh and effective world vertex coordinates match despite different transform decomposition.",
+  "limitations": [
+    "Does not select a preset in an open GUI project",
+    "Does not validate any real filament calibration or printer hardware",
+    "Probe supports one translation-only cube fixture, not arbitrary project transformations",
+    "No phone scan, printer communication, heating, motion, or physical print tested"
+  ],
+  "reproduce": "python3 scripts/probe_slicer_cli.py",
+  "full_artifacts": ".local/slicer-spike/cli-proof/"
+}

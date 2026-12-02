@@ -1,0 +1,8 @@
+Use case: text-localization / precise-object-edit of an existing UI concept board.
+Input image: Fieldnotes UI concept board, edit target. Preserve its overall composition, screen geometry, colors, typography, hierarchy, material illustrations, all controls, all phone screens, and all workflow states.
+
+Make only these narrowly scoped text corrections:
+1. In the desktop's bottom "Recent handoffs" table, use distinct historical filenames. First row (User confirmed) should read "native-baseline-PLA-CF-prev.3mf". Second row (Open requested) should read "native-baseline-PLA-CF-old.3mf". The phone's future resulting filename remains "native-baseline-PLA-CF-01.3mf". This prevents old history records from looking like confirmation of a copy that has not been prepared yet.
+2. In the desktop selected-record inspector, change the Product link value from the invented product URL to "Not recorded". Retain the Product link label and all other record facts.
+
+Keep everything else unchanged. Do not add screens, fields, objects, controls, labels or ornamental elements. This remains a polished high-fidelity raster design study with sample data. Preserve the original landscape aspect ratio and resolution.

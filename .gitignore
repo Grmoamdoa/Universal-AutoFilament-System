@@ -1,0 +1,16 @@
+# Vendor firmware supplied for local inspection; keep large binaries out of Git.
+/offline-ota-x2d_v01/
+.DS_Store
+__pycache__/
+.local/
+.env
+.env.*
+!.env.example
+
+.venv/
+
+# Added for clean public GitHub hygiene
+*.log
+.pytest_cache/
+*.sqlite3
+*.db

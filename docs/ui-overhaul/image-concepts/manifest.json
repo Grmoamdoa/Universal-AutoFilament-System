@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-31",
+  "tool": "Built-in image_gen.imagegen",
+  "generation_mode": "three independent generations plus two targeted image edits",
+  "common_prompt": "common-brief.txt",
+  "production_app_modified": false,
+  "images": [
+    {
+      "concept": "fieldnotes",
+      "file": "fieldnotes-board-v2.png",
+      "width_px": 1536,
+      "height_px": 1024,
+      "bytes": 1786751,
+      "sha256": "1ac82944e483d1c9dbc26a448ce9a16e39e1f28b63c16da212d3bfa386124528",
+      "direction_prompt": "fieldnotes-direction.txt",
+      "refinement_prompt": "fieldnotes-refinement.txt"
+    },
+    {
+      "concept": "workbench",
+      "file": "workbench-board-v1.png",
+      "width_px": 1536,
+      "height_px": 1024,
+      "bytes": 1532771,
+      "sha256": "a6c34b2e9c6c7f1a676fb6b8ac7518e5a43f7a092bb807808554047faeac8ccb",
+      "direction_prompt": "workbench-direction.txt",
+      "refinement_prompt": null
+    },
+    {
+      "concept": "relay",
+      "file": "relay-board-v2.png",
+      "width_px": 1774,
+      "height_px": 887,
+      "bytes": 1761765,
+      "sha256": "3b0ecd45e3575ec1ab7e68ed83089ee673c6748fed54038a906dbf971770bc9f",
+      "direction_prompt": "relay-direction.txt",
+      "refinement_prompt": "relay-refinement.txt"
+    }
+  ],
+  "visual_review": {
+    "fieldnotes": "Library, selected record, project review and labels; historical filenames and missing product reference corrected in v2.",
+    "workbench": "Desktop prepared-copy state precedes the same job\u2019s phone open-request view; editor and download/confirmation actions shown.",
+    "relay": "Scan/review/open-request journey; v2 shows Mac displaying an example code for entry on phone, distinct history jobs, and Prepare rather than an in-app camera action.",
+    "scope": "Design concepts with sample data and illustrative QR graphics; source inventory remains authoritative."
+  }
+}

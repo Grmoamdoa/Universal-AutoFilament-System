@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-02",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "Reference-guided hybrid density/illustration refinement, then targeted simplification and source-material correction; no CLI fallback or raster editing in code.",
+  "transparent_background": false,
+  "selected": {
+    "file": "hybrid-illustrative-v2.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1668321,
+    "sha256": "9f11077cb79c940ebba45cd780a0dd359700ccbdce9cf6930cb62e508f1fd447"
+  },
+  "initial_request": "hybrid-illustrative-request.txt",
+  "initial_reference": {
+    "file": "../mobile-round-5/hybrid-v1.png",
+    "role": "Preferred hybrid visual reference",
+    "sha256": "a8951ededc2075b73fad8a81a12a6546f15c19f8df2f94fbdea6b125436301c2"
+  },
+  "refinement_request": "hybrid-density-refinement.txt",
+  "refinement_reference": "hybrid-illustrative-v1.png",
+  "retained_first_pass": "hybrid-illustrative-v1.png",
+  "review": [
+    "Selected board visually inspected: compact headings and labeled material/project-copy/Mac-check illustrations preserve critical text.",
+    "Refinement removes redundant prose/summary tables and represents the original Material 1 neutrally rather than already updated to blue PLA-CF.",
+    "Copy prepared is distinct from Open requested, and Your check remains pending. Mac drawing is Expected on your Mac, not live readback.",
+    "Static concept only. Diagram comprehension, mobile layout, labels, contrast/accessibility and complete state coverage require later implementation/testing. No application code or live data changed."
+  ]
+}

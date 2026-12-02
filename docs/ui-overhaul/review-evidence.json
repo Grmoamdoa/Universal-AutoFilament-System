@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-31",
+  "scope": "Design-only UI inventory and three interactive concept studies",
+  "variants": [
+    "Relay",
+    "Workbench",
+    "Fieldnotes"
+  ],
+  "syntax_checks": "passed for all three scripts",
+  "local_only_script_check": "passed; no API/network/storage calls in concept scripts",
+  "chrome_native_review": {
+    "relay_handoff": "review > prepared > open_requested > human-confirmed",
+    "workbench_handoff": "prepared > explicit open request > human-confirmed",
+    "fieldnotes_handoff": "review > prepared > explicit open request > activity > human-confirmed",
+    "phone_preview": "iPhone 16 / 393 x 852 CSS px; embedded preview has its own inset",
+    "fieldnotes_phone_record_detail": "visibly checked",
+    "desktop_preview": "approximately 1155 CSS px docked viewport"
+  },
+  "production_app_modified": false,
+  "live_records_modified": false,
+  "printer_actions": false,
+  "exhaustive_browser_or_accessibility_test": false,
+  "next": "Choose a concept or hybrid, then specify and implement the production overhaul."
+}

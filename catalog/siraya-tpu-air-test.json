@@ -1,0 +1,52 @@
+{
+  "spool": {
+    "id": "test-siraya-air-black-001",
+    "name": "Siraya Tech Flex TPU Air · Black",
+    "brand": "Siraya Tech",
+    "material": "TPU",
+    "material_variant": "Active foaming TPU Air",
+    "color": "#202020",
+    "color_name": "Black",
+    "diameter_mm": 1.75,
+    "nominal_weight_g": 1000,
+    "demo": true,
+    "test_record": true,
+    "physical_spool_registered": false,
+    "preset_name": "TEST Siraya TPU Air 260C (uncalibrated) @BBL X2D 0.4 nozzle",
+    "profile_status": "Software test · uncalibrated",
+    "profile_summary": "260 °C · flow 0.57 · X2D 0.4 mm direct drive",
+    "profile_note": "Manufacturer-derived example for testing the handoff. No physical spool or print has been tested. Other extruder variants retain Generic TPU defaults.",
+    "source_url": "https://www.amazon.ca/dp/B0DZCD4Z9M",
+    "manufacturer_url": "https://siraya.tech/products/flex-tpu-air-65a-82a-foaming-flexible-filament",
+    "profile_source_url": "https://siraya.tech/pages/print-settings-download",
+    "guide_url": "https://siraya.tech/pages/siraya-tech-tpu-air-user-manual"
+  },
+  "profile": {
+    "name": "TEST Siraya TPU Air 260C (uncalibrated) @BBL X2D 0.4 nozzle",
+    "base_name": "Generic TPU @BBL X2D 0.4 nozzle",
+    "filament_id": "Paf00001",
+    "source_index_url": "https://siraya.tech/pages/print-settings-download",
+    "source_download_url": "https://drive.google.com/uc?export=download&id=18Ovw7r6OaqzIH6uS67U9gK5htwjwNeea",
+    "source_bundle_sha256": "166a4658da4f89d31779e95f512544e93440b78d3208d5ed2d0446f909a8bc5e",
+    "source_project": "Siraya Tech TPU Air 260°C 70A X2D 0.4mm 20260608.3mf",
+    "verified_on": "2026-10-20",
+    "overrides": {
+      "filament_vendor": ["Siraya Tech"],
+      "filament_density": ["1.15"],
+      "filament_notes": ["SOFTWARE TEST ONLY. Siraya Tech TPU Air manufacturer-derived example; uncalibrated. Direct Drive Standard values only. No physical print tested. https://siraya.tech/pages/siraya-tech-tpu-air-user-manual"],
+      "nozzle_temperature": ["260", "240", "240", "240"],
+      "nozzle_temperature_initial_layer": ["260", "240", "240", "240"],
+      "nozzle_temperature_range_low": ["230"],
+      "nozzle_temperature_range_high": ["270"],
+      "filament_flow_ratio": ["0.57", "1", "1", "1"],
+      "filament_max_volumetric_speed": ["9", "3.2", "3.2", "3.2"],
+      "filament_retraction_length": ["0", "0.4", "0.4", "0.4"],
+      "fan_min_speed": ["60"],
+      "fan_max_speed": ["60"],
+      "overhang_fan_threshold": ["25%"],
+      "slow_down_layer_time": ["8"],
+      "textured_plate_temp": ["35"],
+      "textured_plate_temp_initial_layer": ["35"]
+    }
+  }
+}
